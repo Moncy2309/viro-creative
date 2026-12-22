@@ -1,0 +1,23 @@
+:root{--ink:#17122b;--paper:#f6f6ff;--blue:#3b3bff;--sun:#ffc845}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:17px/1.6 'Instrument Sans',sans-serif;color:var(--ink);background:var(--paper)}
+h1,h2,h3,strong{font-family:'Bricolage Grotesque',sans-serif;line-height:1.1}
+h1{font-size:clamp(2.6rem,8vw,5.6rem);max-width:13ch}h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:28px}
+a{color:inherit}.wrap{max-width:1080px;margin:auto;padding:0 22px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:18px;padding-bottom:18px}
+nav{display:flex;gap:24px}nav a{text-decoration:none}
+.btn{display:inline-block;background:var(--blue);color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:600;margin:4px 0}
+.ghost{background:none;color:var(--ink);border:2px solid var(--ink);padding:10px 20px}
+section{padding-top:80px;padding-bottom:80px}.hero>p{max-width:52ch;margin:22px 0}
+.timeline{position:relative;background:var(--ink);padding:18px;border-radius:14px;margin-top:40px;overflow:hidden}
+.timeline div{display:flex;gap:6px;margin:8px 0}.timeline b{flex:1;background:var(--blue);color:#fff;padding:12px 8px;border-radius:5px;font-size:13px;overflow:hidden;white-space:nowrap}
+.timeline .t2 b{background:var(--sun);color:var(--ink)}.timeline .t3 b{background:#4a4370}
+.head{position:absolute;top:0;bottom:0;width:3px;background:#fff;left:4%;animation:play 7s linear infinite}@keyframes play{to{left:96%}}
+.band{background:#fff}.rows{list-style:none;padding:0}.rows li{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:22px 0;border-top:2px solid var(--ink)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;padding-left:20px}.steps b{display:block}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:28px 0}
+article{border:2px solid var(--ink);border-radius:14px;padding:26px}article strong{display:block;font-size:2.6rem;margin-top:14px}.mid{background:var(--sun)}
+details{border-bottom:1px solid #c9c7e0;padding:18px 0}summary{cursor:pointer;font-weight:600}
+footer{background:var(--ink);color:#fff;padding:70px 0 30px}footer h2{margin-top:28px}footer a{margin-right:18px}
+@media(max-width:700px){nav{display:none}.rows li{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){.head{animation:none}html{scroll-behavior:auto}}
